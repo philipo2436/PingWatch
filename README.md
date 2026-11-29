@@ -45,12 +45,12 @@ Pressing the button doesn't arm the system straight away. It starts a countdown 
 
 <table>
   <tr>
-<img width="1400" height="1050" alt="arming" src="https://github.com/user-attachments/assets/998f9e81-8a6c-4b50-be2b-0c711ba797ca" />
-<img width="1400" height="1050" alt="armed" src="https://github.com/user-attachments/assets/96aae867-2ad9-4073-95ad-c69d323a121a" />
+    <td align="center"><img src="docs/images/arming.jpg" alt="LCD showing ARMING... Leave in: 1s" width="350"></td>
+    <td align="center"><img src="docs/images/armed.jpg" alt="LCD showing ARMED Alarms:5 and Dist: 24 cm" width="350"></td>
   </tr>
   <tr>
-    <td><b>1. Arming.</b> The LCD counts down the 5-second exit delay.</td>
-    <td><b>2. Armed.</b> The sensor is now watching. The top line keeps a running alarm count, and the bottom line shows the live distance: 24 cm here, just outside the 20 cm limit.</td>
+    <td width="350"><b>1. Arming.</b> The LCD counts down the 5-second exit delay.</td>
+    <td width="350"><b>2. Armed.</b> The sensor is now watching. The top line keeps a running alarm count, and the bottom line shows the live distance: 24 cm here, just outside the 20 cm limit.</td>
   </tr>
 </table>
 
