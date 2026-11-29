@@ -71,9 +71,7 @@ ALARM,14
 
 While the alarm runs, the Python logger records every event on the laptop. This plot comes from one of my test sessions:
 
-<p align="center">
-  <img src="docs/images/pingwatch_plot.png" alt="Plot of alarm distances over time" width="700">
-</p>
+<img width="1668" height="967" alt="IMG_0353" src="https://github.com/user-attachments/assets/d93ab973-4ad9-46d6-b7ca-712c97cf25b4" />
 
 Each red dot is one alarm, placed by when it happened and how close the object was. The dashed line is the 20 cm limit, and every dot sits below it, which confirms the alarm only fires inside that range.
 
