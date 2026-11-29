@@ -154,13 +154,11 @@ The two test sketches exist so each part can be checked on its own before everyt
 
 ## Problems I ran into
 
-1. **Arduino not detected after wiring the LCD.** LCD pin 1 (VSS) was wired incorrectly instead of to GND. Fixing that wire made the board show up again. Lesson: check power and ground first, and wire one part at a time.
-2. **`LiquidCrystal.h: No such file or directory`.** The library wasn't installed in my IDE. I installed it from the Library Manager.
-3. **Compile errors after updating the sketch.** I had pasted new code on top of the old code. Clearing the file and opening the new one fixed it.
-4. **Alarm triggered too easily.** I lowered the alarm distance from 30 cm to 20 cm, added the 3-reading confirmation, and moved wires and the pot out of the sensor's line of sight.
-5. **Button flipped between states by itself.** Both wires were on button legs that are connected inside the button, so it behaved as if it were held down. Using diagonally opposite legs fixed it.
-6. **Button sometimes missed presses.** The sensor read could block the loop for up to 25 ms, so a quick tap could land inside that window. I shortened the sensor's timeout to 6 ms, and the button has responded every time since.
-7. **Alarm had to be turned off by hand.** I added a 5-second auto-silence that returns to `ARMED`.
+1. **`LiquidCrystal.h: No such file or directory`.** The library wasn't installed in my IDE. I installed it from the Library Manager.
+2. **Alarm triggered too easily.** I lowered the alarm distance from 30 cm to 20 cm, added the 3-reading confirmation, and moved wires and the pot out of the sensor's line of sight.
+3. **Button flipped between states by itself.** Both wires were on button legs that are connected inside the button, so it behaved as if it were held down. Using diagonally opposite legs fixed it.
+4. **Button sometimes missed presses.** The sensor read could block the loop for up to 25 ms, so a quick tap could land inside that window. I shortened the sensor's timeout to 6 ms, and the button has responded every time since.
+5. **Alarm had to be turned off by hand.** I added a 5-second auto-silence that returns to `ARMED`.
 
 ## Limitations and next steps
 
