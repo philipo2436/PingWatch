@@ -45,8 +45,8 @@ Pressing the button doesn't arm the system straight away. It starts a countdown 
 
 <table>
   <tr>
-    <td align="center"><img src="docs/images/arming.jpg" alt="LCD showing ARMING... Leave in: 1s" width="350"></td>
-    <td align="center"><img src="docs/images/armed.jpg" alt="LCD showing ARMED Alarms:5 and Dist: 24 cm" width="350"></td>
+ <td align="center"><img width="1400" height="1050" alt="arming" src="https://github.com/user-attachments/assets/5757b3b2-1ae7-44fb-836a-bd3ef1d6ab36" />
+ <td align="center"><img width="1400" height="1050" alt="armed" src="https://github.com/user-attachments/assets/a49d9c50-a74f-4bd5-90d5-e76c18f36915" />
   </tr>
   <tr>
     <td width="350" valign="top"><b>1. Arming.</b> The LCD counts down the 5-second exit delay.</td>
