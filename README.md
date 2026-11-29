@@ -87,14 +87,6 @@ Each red dot is one alarm, placed by when it happened and how close the object w
 | Push button | Arm and disarm |
 | Breadboard and jumper wires | |
 
-<p align="center">
-  <img src="docs/images/sensor-closeup.jpg" alt="HC-SR04 ultrasonic sensor on the breadboard, with the arm button to its right" width="500">
-  <br>
-  <em>The HC-SR04 sends out a sound pulse from one side and listens for the echo with the other. The arm/disarm button sits to its right.</em>
-</p>
-
-### Pin map
-
 | Part | Arduino pin |
 |---|---|
 | LCD RS, E, D4, D5, D6, D7 | 2, 3, 4, 5, 6, 7 |
