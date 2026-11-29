@@ -112,7 +112,7 @@ Full wiring tables and build steps are in [docs/BUILD.md](docs/BUILD.md).
 3. Wire the circuit using [docs/BUILD.md](docs/BUILD.md).
 4. Open `firmware/pingwatch/pingwatch.ino`, select **Arduino Uno** and your port, and upload.
 
-### Python logger (optional)
+### Python Logger + Chart
 
 ```
 pip install -r logger/requirements.txt
@@ -171,4 +171,4 @@ The two test sketches exist so each part can be checked on its own before everyt
 
 ## What I learned
 
-Debugging in layers works: check power and wiring first, then test each part with a small sketch before combining them. One wrong wire made the whole board disappear, which looked like a software problem. I also learned how timing affects responsiveness, and how a state machine made it easy to add features like the exit delay and auto-silence without rewriting everything.
+Debugging in layers works >> Check power and wiring first, then test each part with a small sketch before combining them. I had some issues with wiring that I subconsciously attributed to software. I saw how timing affects responsiveness, and how a state machine made it easy to add features like the exit delay and auto-silence without rewriting everything.
