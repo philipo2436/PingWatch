@@ -10,7 +10,7 @@ Built as my first coding project, using an ELEGOO Super Starter Kit.
   <em>The alarm going off: something came within 19 cm of the sensor.</em>
 </p>
 
-**Demo video:** <!-- add link -->
+**Demo video:** <https://www.youtube.com/watch?v=WzY3XZVQroM>
 
 ## Features
 
