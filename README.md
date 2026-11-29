@@ -10,7 +10,13 @@ Built as my first coding project, using an ELEGOO Super Starter Kit.
   <em>The alarm going off: something came within 19 cm of the sensor.</em>
 </p>
 
-**Demo video:** <https://www.youtube.com/watch?v=WzY3XZVQroM>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=WzY3XZVQroM">
+    <img src="https://img.youtube.com/vi/WzY3XZVQroM/hqdefault.jpg" alt="Watch the Pingwatch demo on YouTube" width="560">
+  </a>
+  <br>
+  <em>Click to watch the demo on YouTube</em>
+</p>
 
 ## Features
 
