@@ -154,11 +154,10 @@ The two test sketches exist so each part can be checked on its own before everyt
 
 ## Problems I ran into
 
-1. **`LiquidCrystal.h: No such file or directory`.** The library wasn't installed in my IDE. I installed it from the Library Manager.
-2. **Alarm triggered too easily.** I lowered the alarm distance from 30 cm to 20 cm, added the 3-reading confirmation, and moved wires and the pot out of the sensor's line of sight.
-3. **Button flipped between states by itself.** Both wires were on button legs that are connected inside the button, so it behaved as if it were held down. Using diagonally opposite legs fixed it.
-4. **Button sometimes missed presses.** The sensor read could block the loop for up to 25 ms, so a quick tap could land inside that window. I shortened the sensor's timeout to 6 ms, and the button has responded every time since.
-5. **Alarm had to be turned off by hand.** I added a 5-second auto-silence that returns to `ARMED`.
+1. **Alarm triggered too easily.** I lowered the alarm distance from 30 cm to 20 cm, added the 3-reading confirmation, and moved wires and the pot out of the sensor's line of sight.
+2. **Button flipped between states by itself.** Both wires were on button legs that are connected inside the button, so it behaved as if it were held down. Using diagonally opposite legs fixed it.
+3. **Button sometimes missed presses.** The sensor read could block the loop for up to 25 ms, so a quick tap could land inside that window. I shortened the sensor's timeout to 6 ms, and the button has responded every time since.
+4. **Alarm had to be turned off by hand.** I added a 5-second auto-silence that returns to `ARMED`.
 
 ## Limitations and next steps
 
