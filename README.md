@@ -1,4 +1,4 @@
-# Pingwatch
+# PingWatch
 
 An Arduino motion alarm with a live LCD display and a Python event logger. Press a button to arm it, walk away during a 5-second exit delay, and if anything comes within 20 cm of the ultrasonic sensor, a buzzer sounds and the LCD shows `INTRUDER!`. Every alarm is also streamed over USB to a Python script that saves it to a CSV file and plots it.
 
