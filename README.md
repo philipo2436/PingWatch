@@ -7,7 +7,7 @@ Built as my first coding project, using an ELEGOO Super Starter Kit.
 <p align="center">
   <img src="docs/images/pingwatch.jpg" alt="Pingwatch showing INTRUDER! Alarm 2: 19 cm on the LCD" width="700">
   <br>
-  <em>The alarm going off: something came within 19 cm of the sensor.</em>
+  <em>The alarm going off - something came within 19 cm of the sensor.</em>
 </p>
 
 <p align="center">
